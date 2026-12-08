@@ -1,0 +1,1065 @@
+{
+  "organic": {
+    "blocks": [
+      {
+        "kind": "p",
+        "text": "Discover sustainable agricultural practices that enhance soil health, preserve ecosystems, and produce premium quality crops through time-tested organic methods."
+      },
+      {
+        "kind": "h2",
+        "text": "🌿 Principles of Organic Farming"
+      },
+      {
+        "kind": "li",
+        "text": "Ecology : Work harmoniously with living systems and natural nutrient cycles"
+      },
+      {
+        "kind": "li",
+        "text": "Health : Sustain soil vitality, ecosystem balance, climate stability, and human well‑being"
+      },
+      {
+        "kind": "li",
+        "text": "Fairness : Foster equitable relationships between people and the environment"
+      },
+      {
+        "kind": "li",
+        "text": "Care : Practice responsible farming to protect future generations"
+      },
+      {
+        "kind": "h2",
+        "text": "✅ Complete Organic Farming Process"
+      },
+      {
+        "kind": "h3",
+        "text": "1. 🔍 Site Assessment & Soil Preparation"
+      },
+      {
+        "kind": "li",
+        "text": "Analyze plot characteristics: drainage patterns, soil depth, erosion risk factors"
+      },
+      {
+        "kind": "li",
+        "text": "Comprehensive soil testing for pH levels, essential nutrients, organic matter content"
+      },
+      {
+        "kind": "li",
+        "text": "Enhance fertility using green manure, quality compost, and farmyard manure"
+      },
+      {
+        "kind": "li",
+        "text": "Minimize tillage operations to preserve soil structure and beneficial organisms"
+      },
+      {
+        "kind": "h3",
+        "text": "2. 🔄 Strategic Crop Planning & Rotation"
+      },
+      {
+        "kind": "li",
+        "text": "Select diverse crop varieties based on local microclimate and soil characteristics"
+      },
+      {
+        "kind": "li",
+        "text": "Design comprehensive rotation cycles (3–8 years) to break pest cycles"
+      },
+      {
+        "kind": "li",
+        "text": "Integrate nitrogen-fixing legumes to naturally replenish soil nutrients"
+      },
+      {
+        "kind": "li",
+        "text": "Align crop selection with market demands and premium opportunities"
+      },
+      {
+        "kind": "h3",
+        "text": "3. 💧 Soil & Nutrient Management"
+      },
+      {
+        "kind": "li",
+        "text": "Deploy cover crops like clover and mustard for erosion control"
+      },
+      {
+        "kind": "li",
+        "text": "Enrich soil biology with premium vermicompost and biofertilizers"
+      },
+      {
+        "kind": "li",
+        "text": "Implement conservation agriculture for sustainable soil health"
+      },
+      {
+        "kind": "li",
+        "text": "Build efficient rainwater harvesting systems and structures"
+      },
+      {
+        "kind": "h3",
+        "text": "4. 🛡️ Integrated Pest Management (IPM)"
+      },
+      {
+        "kind": "li",
+        "text": "Monitor pest populations systematically and establish action thresholds"
+      },
+      {
+        "kind": "li",
+        "text": "Apply cultural controls: crop hygiene, strategic trap crops, organic mulching"
+      },
+      {
+        "kind": "li",
+        "text": "Release beneficial insects and implement biological control methods"
+      },
+      {
+        "kind": "li",
+        "text": "Use botanical sprays from neem, garlic, and other natural sources"
+      },
+      {
+        "kind": "h3",
+        "text": "5. 💧 Efficient Water Management"
+      },
+      {
+        "kind": "li",
+        "text": "Construct rainwater harvesting bunds, trenches, and retention structures"
+      },
+      {
+        "kind": "li",
+        "text": "Install precision drip irrigation systems for optimal water efficiency"
+      },
+      {
+        "kind": "li",
+        "text": "Maintain soil moisture using organic mulches and ground covers"
+      },
+      {
+        "kind": "li",
+        "text": "Prevent waterlogging issues and manage soil salinity effectively"
+      },
+      {
+        "kind": "h3",
+        "text": "6. 📋 Documentation & Certification"
+      },
+      {
+        "kind": "li",
+        "text": "Develop comprehensive Organic System Plan (OSP) with detailed methods"
+      },
+      {
+        "kind": "li",
+        "text": "Maintain meticulous records of inputs, operations, harvests, and transitions"
+      },
+      {
+        "kind": "li",
+        "text": "Explore affordable Participatory Guarantee Systems (PGS) certification"
+      },
+      {
+        "kind": "li",
+        "text": "Establish buffer zones and implement contamination prevention measures"
+      },
+      {
+        "kind": "h3",
+        "text": "7. 📈 Marketing & Value Addition"
+      },
+      {
+        "kind": "li",
+        "text": "Target premium market segments: cooperatives, organic stores, export markets"
+      },
+      {
+        "kind": "li",
+        "text": "Differentiate products through transparency, farm visits, and authentic storytelling"
+      },
+      {
+        "kind": "li",
+        "text": "Explore value-added processing like cold-pressed oils to increase profit margins"
+      },
+      {
+        "kind": "li",
+        "text": "Build direct consumer relationships and establish brand recognition"
+      },
+      {
+        "kind": "h2",
+        "text": "🌾 Crop-Specific Organic Best Practices"
+      },
+      {
+        "kind": "h3",
+        "text": "🍚 Rice (SRI Method)"
+      },
+      {
+        "kind": "p",
+        "text": "Transplant young seedlings at 8–12 days with optimized wide spacing. Use intermittent wetting techniques to dramatically reduce water consumption while enhancing robust root development and grain quality."
+      },
+      {
+        "kind": "h3",
+        "text": "🌾 Millets"
+      },
+      {
+        "kind": "p",
+        "text": "Cultivate these hardy, drought-resistant, low-input crops. Strategically intercrop with nitrogen-fixing legumes to naturally improve soil fertility and create sustainable farming ecosystems."
+      },
+      {
+        "kind": "h3",
+        "text": "🫘 Guar (Cluster Bean)"
+      },
+      {
+        "kind": "p",
+        "text": "Grow this exceptional heat-tolerant crop using farmyard manure (25 tonnes per hectare) combined with beneficial biofertilizers at sowing. Requires minimal post-establishment care."
+      },
+      {
+        "kind": "h3",
+        "text": "🧵 Organic Cotton"
+      },
+      {
+        "kind": "p",
+        "text": "Integrate natural pest-repellent companion plants and apply targeted biofertilizers. Success story from Chhindwara, Madhya Pradesh demonstrates restored soil health and improved profitability."
+      },
+      {
+        "kind": "h3",
+        "text": "🌱 Multi-Crop Systems"
+      },
+      {
+        "kind": "p",
+        "text": "Adopt traditional intercropping systems like 'Barahnaja' (featuring 12+ complementary species) to dramatically boost biodiversity, enhance ecosystem resilience, and optimize land use efficiency."
+      },
+      {
+        "kind": "h2",
+        "text": "📈 Success Story: Organic Wheat Transformation in Punjab"
+      },
+      {
+        "kind": "p",
+        "text": "Sucha Singh Pabla's remarkable journey: Successfully transitioned 27 acres to certified organic wheat production, achieving exceptional results that demonstrate the commercial viability and environmental benefits of organic agriculture."
+      },
+      {
+        "kind": "h3",
+        "text": "💰 Economic Impact"
+      },
+      {
+        "kind": "p",
+        "text": "Premium market price of ₹3,500 per quintal with approximately 50% improved profit margins compared to conventional farming methods."
+      },
+      {
+        "kind": "h3",
+        "text": "🌱 Environmental Benefits"
+      },
+      {
+        "kind": "p",
+        "text": "Significantly healthier soil microbiome, improved air quality, elimination of stubble burning practices, and enhanced ecosystem biodiversity."
+      },
+      {
+        "kind": "h3",
+        "text": "📉 Cost Optimization"
+      },
+      {
+        "kind": "p",
+        "text": "Substantial reduction in input costs through elimination of synthetic fertilizers and pesticides, replaced with sustainable organic alternatives."
+      },
+      {
+        "kind": "h2",
+        "text": "🎥 & 🎮 Interactive Learning Resources"
+      },
+      {
+        "kind": "h3",
+        "text": "🎥 Educational Video Content"
+      },
+      {
+        "kind": "p",
+        "text": "\"Organic Farming – Why & How\" - Comprehensive video series covering fundamental principles, practical implementation strategies, and real-world success stories from organic farming pioneers."
+      },
+      {
+        "kind": "h3",
+        "text": "🎮 Interactive Simulation"
+      },
+      {
+        "kind": "p",
+        "text": "\"Cornucopia\" - Advanced interactive simulation platform where you can explore complex soil-water-crop dynamics, experiment with different organic practices, and observe their long-term impacts on farm ecosystems."
+      }
+    ],
+    "links": []
+  },
+  "plantation": {
+    "blocks": [
+      {
+        "kind": "h2",
+        "text": "Research and Development"
+      },
+      {
+        "kind": "p",
+        "text": "Selecting the right crops for cultivation is a critical step in agricultural planning. It involves analyzing various factors such as climate, soil characteristics, and market demand to ensure optimal yield and profitability."
+      },
+      {
+        "kind": "h3",
+        "text": "1. Assessing Climate Conditions"
+      },
+      {
+        "kind": "p",
+        "text": "Climate plays a pivotal role in determining which crops can thrive in a particular region. Key climatic factors to consider include:"
+      },
+      {
+        "kind": "li",
+        "text": "Temperature Ranges: Understanding the average temperatures helps in selecting crops that can withstand local heat or cold."
+      },
+      {
+        "kind": "li",
+        "text": "Rainfall Patterns: Analyzing annual precipitation and its distribution is essential, especially for rain-fed agriculture."
+      },
+      {
+        "kind": "li",
+        "text": "Growing Season Length: The duration between the last and first frost dates influences the types of crops that can be grown."
+      },
+      {
+        "kind": "p",
+        "text": "For instance, in regions like Vidarbha, Maharashtra, farmers are shifting from traditional crops like cotton and soybean to maize due to its higher yield and better market prices, despite challenges like wildlife intrusion."
+      },
+      {
+        "kind": "h3",
+        "text": "2. Analyzing Soil Characteristics"
+      },
+      {
+        "kind": "p",
+        "text": "Soil health is fundamental to crop productivity. Key soil factors include:"
+      },
+      {
+        "kind": "li",
+        "text": "Soil Type: Sandy, loamy, or clay soils have different water retention and nutrient profiles."
+      },
+      {
+        "kind": "li",
+        "text": "pH Levels: Certain crops require specific pH ranges for optimal nutrient uptake."
+      },
+      {
+        "kind": "li",
+        "text": "Nutrient Content: Assessing levels of nitrogen, phosphorus, potassium, and other micronutrients is crucial."
+      },
+      {
+        "kind": "p",
+        "text": "Regular soil testing can guide amendments and crop selection. For example, legumes like beans and peas can enrich nitrogen-deficient soils."
+      },
+      {
+        "kind": "h3",
+        "text": "3. Evaluating Market Demand"
+      },
+      {
+        "kind": "p",
+        "text": "Understanding market trends ensures that the cultivated crops meet consumer needs and fetch profitable prices. Considerations include:"
+      },
+      {
+        "kind": "li",
+        "text": "Local Consumption Patterns: Growing crops that are staples in the local diet can ensure steady demand."
+      },
+      {
+        "kind": "li",
+        "text": "Export Potential: Some crops may have higher value in international markets."
+      },
+      {
+        "kind": "li",
+        "text": "Price Volatility: Analyzing historical price data can help in choosing crops with stable returns."
+      },
+      {
+        "kind": "p",
+        "text": "Incorporating market research into crop planning can enhance profitability."
+      },
+      {
+        "kind": "h3",
+        "text": "4. Leveraging Technology and Data"
+      },
+      {
+        "kind": "p",
+        "text": "Modern tools can assist in making informed decisions:"
+      },
+      {
+        "kind": "li",
+        "text": "Machine Learning Models: These can predict suitable crops based on historical data, climate forecasts, and soil conditions."
+      },
+      {
+        "kind": "li",
+        "text": "Geographic Information Systems (GIS): GIS can map soil types, rainfall patterns, and other variables to aid in crop selection."
+      },
+      {
+        "kind": "li",
+        "text": "Mobile Applications: Apps can provide real-time data on weather, market prices, and best practices."
+      },
+      {
+        "kind": "p",
+        "text": "By integrating these technologies, farmers can optimize crop choices and enhance resilience to climate variability."
+      },
+      {
+        "kind": "h2",
+        "text": "Soil Preparation"
+      },
+      {
+        "kind": "p",
+        "text": "Proper soil preparation is essential for successful crop cultivation. It involves several key steps to ensure the soil is fertile, well-structured, and ready to support healthy plant growth."
+      },
+      {
+        "kind": "h3",
+        "text": "1. Soil Testing and Analysis"
+      },
+      {
+        "kind": "p",
+        "text": "Begin by testing the soil to determine its pH level, nutrient content, and texture. This information helps in identifying necessary amendments to optimize soil fertility."
+      },
+      {
+        "kind": "h3",
+        "text": "2. Clearing the Land"
+      },
+      {
+        "kind": "p",
+        "text": "Remove any existing vegetation, rocks, and debris from the field. This can be done manually or with the help of machinery, depending on the size of the land."
+      },
+      {
+        "kind": "h3",
+        "text": "3. Ploughing"
+      },
+      {
+        "kind": "p",
+        "text": "Ploughing involves turning over the top layer of soil to loosen it, improve aeration, and incorporate organic matter. This process also helps in controlling weeds and pests."
+      },
+      {
+        "kind": "h3",
+        "text": "4. Harrowing"
+      },
+      {
+        "kind": "p",
+        "text": "After ploughing, harrowing is performed to break up large soil clumps and create a fine tilth suitable for planting. It also aids in leveling the soil surface."
+      },
+      {
+        "kind": "h3",
+        "text": "5. Levelling"
+      },
+      {
+        "kind": "p",
+        "text": "Level the field to ensure uniform water distribution during irrigation and prevent waterlogging. This can be achieved using leveling tools or machinery."
+      },
+      {
+        "kind": "h3",
+        "text": "6. Incorporating Organic Matter"
+      },
+      {
+        "kind": "p",
+        "text": "Add compost, aged manure, or other organic materials to enrich the soil with nutrients, enhance its structure, and promote beneficial microbial activity."
+      },
+      {
+        "kind": "h3",
+        "text": "7. Moisture Management"
+      },
+      {
+        "kind": "p",
+        "text": "Ensure the soil has adequate moisture content before planting. Overly dry or waterlogged soils can hinder seed germination and root development."
+      },
+      {
+        "kind": "h3",
+        "text": "8. Final Soil Preparation"
+      },
+      {
+        "kind": "p",
+        "text": "Before sowing seeds, perform a final check to ensure the soil is well-prepared, free of weeds, and has the appropriate structure and moisture levels for planting."
+      },
+      {
+        "kind": "h2",
+        "text": "Seed Sowing"
+      },
+      {
+        "kind": "p",
+        "text": "Proper seed sowing is crucial for successful crop cultivation. It involves selecting appropriate methods and ensuring optimal seed placement to promote healthy germination and growth."
+      },
+      {
+        "kind": "h3",
+        "text": "1. Choosing the Right Sowing Method"
+      },
+      {
+        "kind": "p",
+        "text": "Different crops and field conditions require specific sowing techniques:"
+      },
+      {
+        "kind": "li",
+        "text": "Broadcast Seeding: Scattering seeds evenly over the soil surface, suitable for cover crops and lawns. This method is quick but may result in uneven distribution and depth. Learn more"
+      },
+      {
+        "kind": "li",
+        "text": "Drill Seeding: Using a seed drill to place seeds at uniform depth and spacing, enhancing seed-to-soil contact and germination rates. Learn more"
+      },
+      {
+        "kind": "li",
+        "text": "Precision Seeding: Placing individual seeds at exact intervals and depths, reducing seed wastage and ensuring optimal plant spacing. Learn more"
+      },
+      {
+        "kind": "li",
+        "text": "Dibbling: Manually placing seeds into holes at specific depths, commonly used for larger seeds or in small-scale farming. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "2. Ensuring Optimal Seed Placement"
+      },
+      {
+        "kind": "p",
+        "text": "Key factors to consider for effective seed placement:"
+      },
+      {
+        "kind": "li",
+        "text": "Depth: Sow seeds at a depth of 2–3 times their diameter to ensure adequate soil coverage and access to moisture. Learn more"
+      },
+      {
+        "kind": "li",
+        "text": "Spacing: Maintain appropriate spacing between seeds to reduce competition for nutrients, light, and water. For example, mark grid lines in the seedbed to guide placement. Learn more"
+      },
+      {
+        "kind": "li",
+        "text": "Seed-to-Soil Contact: Ensure good contact between seeds and soil to facilitate moisture absorption and germination. Firm the soil gently after sowing. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "3. Tools and Equipment"
+      },
+      {
+        "kind": "p",
+        "text": "Utilizing appropriate tools can enhance sowing efficiency and accuracy:"
+      },
+      {
+        "kind": "li",
+        "text": "Manual Seeders: Devices that assist in placing seeds at consistent depths and spacing, suitable for small to medium-scale operations."
+      },
+      {
+        "kind": "li",
+        "text": "Seed Drills: Mechanized equipment that sows seeds in rows at precise depths and intervals, ideal for large-scale farming."
+      },
+      {
+        "kind": "li",
+        "text": "Seed Trays: Containers used for starting seeds indoors or in controlled environments before transplanting."
+      },
+      {
+        "kind": "h3",
+        "text": "4. Best Practices"
+      },
+      {
+        "kind": "p",
+        "text": "To maximize germination and crop establishment:"
+      },
+      {
+        "kind": "li",
+        "text": "Soil Preparation: Ensure the seedbed is well-tilled, free of debris, and has adequate moisture."
+      },
+      {
+        "kind": "li",
+        "text": "Timing: Sow seeds during optimal planting seasons and under favorable weather conditions."
+      },
+      {
+        "kind": "li",
+        "text": "Aftercare: Monitor soil moisture, protect seedlings from pests, and thin overcrowded areas to promote healthy growth."
+      },
+      {
+        "kind": "h2",
+        "text": "Irrigation and Fertilization"
+      },
+      {
+        "kind": "p",
+        "text": "Implementing efficient irrigation systems and applying suitable fertilizers are crucial for optimal crop growth and yield. These practices ensure that plants receive the necessary water and nutrients at the right time and in the right amounts."
+      },
+      {
+        "kind": "h3",
+        "text": "1. Efficient Irrigation Systems"
+      },
+      {
+        "kind": "p",
+        "text": "Selecting the appropriate irrigation method depends on factors like crop type, soil characteristics, and water availability. Common irrigation systems include:"
+      },
+      {
+        "kind": "li",
+        "text": "Drip Irrigation: Delivers water directly to the plant's root zone through a network of pipes and emitters, minimizing evaporation and runoff. This method is highly efficient and suitable for various crops. Learn more"
+      },
+      {
+        "kind": "li",
+        "text": "Sprinkler Irrigation: Distributes water through overhead sprinklers, simulating rainfall. It's adaptable to various field conditions and crop types. Learn more"
+      },
+      {
+        "kind": "li",
+        "text": "Surface Irrigation: Involves the flow of water over the soil surface to irrigate crops. It's commonly used in flat terrains with specific soil types. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "2. Fertilization Practices"
+      },
+      {
+        "kind": "p",
+        "text": "Fertilizers supply essential nutrients required for plant growth. They can be categorized into:"
+      },
+      {
+        "kind": "li",
+        "text": "Organic Fertilizers: Derived from natural sources like compost and manure. They release nutrients slowly and improve soil health over time. Learn more"
+      },
+      {
+        "kind": "li",
+        "text": "Inorganic Fertilizers: Synthetically manufactured to provide immediate nutrient availability. Common types include nitrogen-based, phosphorus-based, and potassium-based fertilizers. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "3. Fertilizer Application Methods"
+      },
+      {
+        "kind": "p",
+        "text": "The method of fertilizer application affects nutrient availability and uptake. Common methods include:"
+      },
+      {
+        "kind": "li",
+        "text": "Broadcasting: Spreading fertilizer uniformly over the field surface. Suitable for pre-planting and top-dressing applications. Learn more"
+      },
+      {
+        "kind": "li",
+        "text": "Band Placement: Placing fertilizer in bands near the seed or plant roots to enhance nutrient uptake efficiency. Learn more"
+      },
+      {
+        "kind": "li",
+        "text": "Fertigation: Integrating fertilizer application with irrigation water, allowing precise nutrient delivery. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "4. Best Practices"
+      },
+      {
+        "kind": "p",
+        "text": "To maximize the benefits of irrigation and fertilization:"
+      },
+      {
+        "kind": "li",
+        "text": "Regularly monitor soil moisture and nutrient levels."
+      },
+      {
+        "kind": "li",
+        "text": "Adjust irrigation schedules based on weather conditions and crop requirements."
+      },
+      {
+        "kind": "li",
+        "text": "Use soil tests to determine nutrient deficiencies and tailor fertilizer applications accordingly."
+      },
+      {
+        "kind": "li",
+        "text": "Implement water-saving techniques like mulching to reduce evaporation."
+      },
+      {
+        "kind": "h2",
+        "text": "Pest and Disease Management"
+      },
+      {
+        "kind": "p",
+        "text": "Protecting crops from pests and diseases is crucial for ensuring healthy yields. Integrated Pest Management (IPM) offers a sustainable approach that combines various practices to manage pests effectively while minimizing environmental impact."
+      },
+      {
+        "kind": "h3",
+        "text": "1. Understanding Integrated Pest Management (IPM)"
+      },
+      {
+        "kind": "p",
+        "text": "IPM is an ecosystem-based strategy that focuses on long-term prevention of pests or their damage through a combination of techniques such as biological control, habitat manipulation, and use of resistant varieties. Pesticides are used only after monitoring indicates they are needed, and treatments are made with the goal of removing only the target organism. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "2. Key Components of IPM"
+      },
+      {
+        "kind": "li",
+        "text": "Monitoring: Regularly inspect crops to identify pest presence and assess infestation levels."
+      },
+      {
+        "kind": "li",
+        "text": "Prevention: Implement cultural practices like crop rotation, intercropping, and selecting disease-resistant varieties to reduce pest establishment. Learn more"
+      },
+      {
+        "kind": "li",
+        "text": "Control: When necessary, apply targeted control methods, prioritizing biological and physical controls before chemical options."
+      },
+      {
+        "kind": "h3",
+        "text": "3. Biological Control Methods"
+      },
+      {
+        "kind": "p",
+        "text": "Utilize natural predators and parasites to manage pest populations:"
+      },
+      {
+        "kind": "li",
+        "text": "Predators: Introduce beneficial insects like ladybugs and lacewings that feed on pests."
+      },
+      {
+        "kind": "li",
+        "text": "Parasitoids: Use wasps that lay eggs in or on pests, leading to their demise."
+      },
+      {
+        "kind": "li",
+        "text": "Pathogens: Apply microbial agents like Bacillus thuringiensis to target specific pests. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "4. Cultural and Mechanical Practices"
+      },
+      {
+        "kind": "p",
+        "text": "Modify farming practices to deter pests:"
+      },
+      {
+        "kind": "li",
+        "text": "Crop Rotation: Change crop species in a field each season to disrupt pest life cycles."
+      },
+      {
+        "kind": "li",
+        "text": "Sanitation: Remove plant debris and weeds that can harbor pests."
+      },
+      {
+        "kind": "li",
+        "text": "Physical Barriers: Use row covers or nets to prevent pest access. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "5. Chemical Controls"
+      },
+      {
+        "kind": "p",
+        "text": "When other methods are insufficient, apply pesticides judiciously:"
+      },
+      {
+        "kind": "li",
+        "text": "Selective Pesticides: Choose products that target specific pests with minimal impact on beneficial organisms."
+      },
+      {
+        "kind": "li",
+        "text": "Application Timing: Apply treatments during periods when pests are most vulnerable."
+      },
+      {
+        "kind": "li",
+        "text": "Resistance Management: Rotate pesticides with different modes of action to prevent resistance development. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "6. Technological Innovations"
+      },
+      {
+        "kind": "p",
+        "text": "Leverage technology to enhance pest management:"
+      },
+      {
+        "kind": "li",
+        "text": "Robotics: Utilize robots equipped with sensors to detect and treat pest infestations precisely. Learn more"
+      },
+      {
+        "kind": "li",
+        "text": "Digital Monitoring: Implement tools like PestTrap and Filiz sensor stations for real-time pest monitoring. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "7. Case Study: Mango Crops in Uttar Pradesh"
+      },
+      {
+        "kind": "p",
+        "text": "In Uttar Pradesh, mango crops have faced significant pest infestations, notably from the paired fruit borer and semilooper. Rising temperatures have exacerbated the issue, leading to scarring and reduced fruit quality. Effective management strategies include targeted insecticide application, tree trunk spraying, and horticultural practices like frequent light irrigation, mulching, and canopy management. Learn more"
+      },
+      {
+        "kind": "h2",
+        "text": "Harvesting"
+      },
+      {
+        "kind": "p",
+        "text": "Harvesting crops at the optimal time is crucial to ensure maximum yield, quality, and shelf life. Proper techniques and post-harvest handling further preserve the nutritional value and marketability of the produce."
+      },
+      {
+        "kind": "h3",
+        "text": "1. Determining Optimal Harvest Time"
+      },
+      {
+        "kind": "p",
+        "text": "The ideal harvest time varies depending on the crop type, intended use, and local climate conditions. Key indicators include:"
+      },
+      {
+        "kind": "li",
+        "text": "Visual cues: Changes in color, size, and texture signify maturity. For instance, grains turn from green to golden brown when ready."
+      },
+      {
+        "kind": "li",
+        "text": "Moisture content: Measuring moisture levels helps determine readiness, especially for grains and legumes."
+      },
+      {
+        "kind": "li",
+        "text": "Days after planting: Tracking the number of days since planting provides a general guideline for harvest timing. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "2. Best Time of Day to Harvest"
+      },
+      {
+        "kind": "p",
+        "text": "Harvesting during the cooler parts of the day helps maintain crop quality:"
+      },
+      {
+        "kind": "li",
+        "text": "Early morning: Ideal for most vegetables and fruits as they are crisp and hydrated. Learn more"
+      },
+      {
+        "kind": "li",
+        "text": "Evening: If morning harvest isn't feasible, evening is the next best option to avoid midday heat stress on produce. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "3. Harvesting Techniques"
+      },
+      {
+        "kind": "p",
+        "text": "Employing appropriate harvesting methods minimizes damage and preserves quality:"
+      },
+      {
+        "kind": "li",
+        "text": "Manual harvesting: Suitable for delicate crops; use sharp tools to prevent bruising."
+      },
+      {
+        "kind": "li",
+        "text": "Mechanical harvesting: Efficient for large-scale operations; ensure machinery is calibrated to reduce crop loss."
+      },
+      {
+        "kind": "li",
+        "text": "Use of harvesting aids: Tools like Brix meters help assess sugar levels in fruits, indicating ripeness. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "4. Post-Harvest Handling"
+      },
+      {
+        "kind": "p",
+        "text": "Proper post-harvest practices are essential to maintain quality and extend shelf life:"
+      },
+      {
+        "kind": "li",
+        "text": "Cooling: Rapidly reduce field heat to slow down respiration and decay. Learn more"
+      },
+      {
+        "kind": "li",
+        "text": "Cleaning and sorting: Remove debris and sort produce based on size and quality."
+      },
+      {
+        "kind": "li",
+        "text": "Packaging: Use appropriate containers to protect against physical damage and contamination."
+      },
+      {
+        "kind": "li",
+        "text": "Storage: Maintain optimal temperature and humidity levels specific to each crop to prolong freshness. Learn more"
+      },
+      {
+        "kind": "h2",
+        "text": "Post-Harvest Handling"
+      },
+      {
+        "kind": "p",
+        "text": "Effective post-harvest handling is crucial to maintain the quality, safety, and shelf life of fruits and vegetables. Proper practices reduce losses, preserve nutritional value, and ensure marketability."
+      },
+      {
+        "kind": "h3",
+        "text": "1. Cleaning and Washing"
+      },
+      {
+        "kind": "p",
+        "text": "Remove soil, debris, and potential contaminants from produce:"
+      },
+      {
+        "kind": "li",
+        "text": "Use clean water: Employ potable water for washing to prevent microbial contamination."
+      },
+      {
+        "kind": "li",
+        "text": "Sanitize equipment: Regularly clean and sanitize tools and surfaces to maintain hygiene standards. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "2. Sorting and Grading"
+      },
+      {
+        "kind": "p",
+        "text": "Categorize produce based on quality parameters:"
+      },
+      {
+        "kind": "li",
+        "text": "Remove damaged items: Discard bruised, overripe, or diseased produce to prevent spoilage."
+      },
+      {
+        "kind": "li",
+        "text": "Grade by size and ripeness: Ensure uniformity for market preferences and pricing. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "3. Packaging"
+      },
+      {
+        "kind": "p",
+        "text": "Protect produce during transportation and storage:"
+      },
+      {
+        "kind": "li",
+        "text": "Use appropriate materials: Select packaging that allows ventilation and minimizes physical damage."
+      },
+      {
+        "kind": "li",
+        "text": "Label correctly: Include information on product type, grade, and handling instructions. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "4. Storage"
+      },
+      {
+        "kind": "p",
+        "text": "Maintain optimal conditions to prolong freshness:"
+      },
+      {
+        "kind": "li",
+        "text": "Temperature control: Store produce at temperatures suitable for each type to slow down respiration and decay."
+      },
+      {
+        "kind": "li",
+        "text": "Humidity management: Maintain appropriate humidity levels to prevent dehydration or mold growth."
+      },
+      {
+        "kind": "li",
+        "text": "Ethylene sensitivity: Store ethylene-producing fruits separately from sensitive vegetables to avoid premature ripening. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "5. Transportation"
+      },
+      {
+        "kind": "p",
+        "text": "Ensure safe and efficient movement of produce:"
+      },
+      {
+        "kind": "li",
+        "text": "Use refrigerated vehicles: Maintain cold chain during transit to preserve quality."
+      },
+      {
+        "kind": "li",
+        "text": "Handle with care: Minimize mechanical damage by proper loading and unloading practices. Learn more"
+      },
+      {
+        "kind": "h3",
+        "text": "6. Innovative Storage Solutions"
+      },
+      {
+        "kind": "p",
+        "text": "Explore cost-effective methods for small-scale farmers:"
+      },
+      {
+        "kind": "li",
+        "text": "Zero Energy Cool Chambers (ZECC): Utilize evaporative cooling techniques to store produce without electricity. Learn more"
+      }
+    ],
+    "links": [
+      {
+        "href": "https://en.wikipedia.org/wiki/Broadcast_seeding",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://en.wikipedia.org/wiki/Seed_drill",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://en.wikipedia.org/wiki/Precision_seeding",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://eagri.org/eagri50/FMP211/lec08.html",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://en.wikipedia.org/wiki/Sowing",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://extension.psu.edu/sowing-annual-seeds",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://www.nrcs.usda.gov/plantmaterials/azpmctn13355.pdf",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://en.wikipedia.org/wiki/Drip_irrigation",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://www.nrcs.usda.gov/sites/default/files/2023-01/Selecting%20an%20Irrigation%20System-%20Small%20Scale%20Solutions%20for%20your%20Farm.pdf",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://eos.com/blog/types-of-fertilizers/",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://agritech.tnau.ac.in/agriculture/agri_nutrientmgt_methodsoffertilizerappln.html",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://en.wikipedia.org/wiki/Fertigation",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://ipm.ucanr.edu/whatisipm/",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://eos.com/blog/integrated-pest-management/",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://en.wikipedia.org/wiki/Biological_pest_control",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://en.wikipedia.org/wiki/Cultural_control",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://www.epa.gov/safepestcontrol/integrated-pest-management-ipm-principles",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://timesofindia.indiatimes.com/city/kolkata/iit-kgp-robot-to-help-keep-your-crop-pest-free/articleshow/121195143.cms",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://www.doktar.com/en/blog/digital-agtech/what-are-the-best-practices-for-managing-agricultural-pests/",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://timesofindia.indiatimes.com/city/lucknow/pest-attack-hits-mango-crop-in-up-quality-at-risk/articleshow/121219275.cms",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://www.researchgate.net/post/What_is_the_optimal_time_to_harvest_crops",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://piedmontmastergardeners.org/article/guidelines-for-harvesting-vegetables/",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://www.sare.org/wp-content/uploads/Harvesting_Crops_for_Market.pdf",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://www.thrivelot.com/resources/how-harvest-timing-impacts-garden-yield-and-flavor",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://urbanagriculture.horticulture.wisc.edu/postharvest-management/",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://agriculture.institute/post-harvest-mgt-principles/",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://www.food-safety.com/articles/857-best-practices-in-produce-postharvest-handling-and-sanitation",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://www.postharvest.com/blog/a-guide-to-post-harvest-treatment-and-handling-of-fruits-and-vegetables",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://farmwella.com/5-best-practices-for-post-harvest-handling-and-processing/",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://www.mdpi.com/2071-1050/15/2/1331",
+        "label": "Learn more"
+      },
+      {
+        "href": "https://en.wikipedia.org/wiki/Evaporative_cooling_chambers",
+        "label": "Learn more"
+      }
+    ]
+  }
+}

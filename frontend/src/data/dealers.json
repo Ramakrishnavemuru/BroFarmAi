@@ -1,0 +1,218 @@
+[
+  {
+    "name": "M/S Gurukirpa Agro Centre",
+    "city": "ludhiana",
+    "state": "punjab",
+    "category": "pesticide",
+    "address": "Kohara, Sahnewal Road, Village Jandiale, Ludhiana",
+    "services": "Pesticides, Insecticides, Fertilizers",
+    "phone": ""
+  },
+  {
+    "name": "M/S Hicon Pest Control",
+    "city": "ludhiana",
+    "state": "punjab",
+    "category": "pesticide",
+    "address": "SCO 4, 2nd Floor, New Shopping Centre, Ghumar Mandi, Ludhiana",
+    "services": "Pest Control Solutions, Spraying Equipment",
+    "phone": ""
+  },
+  {
+    "name": "Singla Tractors",
+    "city": "fazilka",
+    "state": "punjab",
+    "category": "tractor",
+    "address": "Malout Road, Near 132 KVA Sub Station, Abohar, Fazilka",
+    "services": "Tractor Sales, Leasing, Maintenance",
+    "phone": ""
+  },
+  {
+    "name": "GURKIRPA AUTOS",
+    "city": "sangrur",
+    "state": "punjab",
+    "category": "tractor",
+    "address": "M.K. Bypass Road, Dhuri, Sangrur",
+    "services": "Auto Parts, Tractor Accessories",
+    "phone": ""
+  },
+  {
+    "name": "Majha Agro Traders",
+    "city": "amritsar",
+    "state": "punjab",
+    "category": "tractor",
+    "address": "Ground Floor, Ajnala, Amritsar Road, Bhakha Hari Singh, Amritsar - 143102",
+    "services": "Agricultural Trading, Equipment Supply",
+    "phone": "+919855562888"
+  },
+  {
+    "name": "Sonalika Samrat Combine Harvester",
+    "city": "ludhiana",
+    "state": "punjab",
+    "category": "harvester",
+    "address": "Available through Sonalika dealers across Punjab",
+    "services": "Combine Harvesters, Seasonal Leasing",
+    "phone": "+919587886664"
+  },
+  {
+    "name": "Kartar Agro Industries Pvt. Ltd.",
+    "city": "ludhiana",
+    "state": "punjab",
+    "category": "harvester",
+    "address": "Industrial Area, Ludhiana",
+    "services": "Professional Harvesting Equipment & Services",
+    "phone": ""
+  },
+  {
+    "name": "Bhajan Singh & Bros",
+    "city": "ludhiana",
+    "state": "punjab",
+    "category": "equipment",
+    "address": "1913/36, Bhagwan Chowk, Janta Nagar, Gill Road, Ludhiana - 141003",
+    "services": "Agricultural Tools, Spare Parts",
+    "phone": "+919884395093"
+  },
+  {
+    "name": "GPN Machine Tools",
+    "city": "ludhiana",
+    "state": "punjab",
+    "category": "equipment",
+    "address": "2436/2, Gali No-16, Dashmesh Nagar, Gill Road, Ludhiana - 141003",
+    "services": "Machine Tools, Equipment Repair",
+    "phone": ""
+  },
+  {
+    "name": "JRS Farmparts",
+    "city": "ludhiana",
+    "state": "punjab",
+    "category": "equipment",
+    "address": "C-87, Phase 5, Focal Point, Ludhiana - 141010",
+    "services": "Farm Parts, Replacement Components",
+    "phone": "+919779701222"
+  },
+  {
+    "name": "Haryana Agro Solutions",
+    "city": "gurgaon",
+    "state": "haryana",
+    "category": "pesticide",
+    "address": "",
+    "services": "Pesticide & Fertilizer",
+    "phone": ""
+  },
+  {
+    "name": "UP Krishi Kendra",
+    "city": "lucknow",
+    "state": "uttar-pradesh",
+    "category": "tractor",
+    "address": "",
+    "services": "Tractor Leasing & Repair",
+    "phone": ""
+  },
+  {
+    "name": "Maharashtra Farm Equipment",
+    "city": "pune",
+    "state": "maharashtra",
+    "category": "harvester",
+    "address": "",
+    "services": "Combine Harvester Rental",
+    "phone": ""
+  },
+  {
+    "name": "Bengal Agri Solutions",
+    "city": "kolkata",
+    "state": "west-bengal",
+    "category": "pesticide",
+    "address": "",
+    "services": "Pesticide & Fertilizer Supply",
+    "phone": ""
+  },
+  {
+    "name": "MP Krishi Center",
+    "city": "bhopal",
+    "state": "madhya-pradesh",
+    "category": "tractor",
+    "address": "",
+    "services": "Tractor Sales & Service",
+    "phone": ""
+  },
+  {
+    "name": "Karnataka Farm Equipment",
+    "city": "bangalore",
+    "state": "karnataka",
+    "category": "harvester",
+    "address": "",
+    "services": "Combine Harvester Rental",
+    "phone": ""
+  },
+  {
+    "name": "AP Agro Industries",
+    "city": "visakhapatnam",
+    "state": "andhra-pradesh",
+    "category": "equipment",
+    "address": "",
+    "services": "Agricultural Equipment",
+    "phone": ""
+  },
+  {
+    "name": "Telangana Seed Corp",
+    "city": "hyderabad",
+    "state": "telangana",
+    "category": "pesticide",
+    "address": "",
+    "services": "Seeds & Pesticides",
+    "phone": ""
+  },
+  {
+    "name": "Tamil Nadu Farm Tech",
+    "city": "chennai",
+    "state": "tamil-nadu",
+    "category": "tractor",
+    "address": "",
+    "services": "Tractor Leasing & Repair",
+    "phone": ""
+  },
+  {
+    "name": "Kerala Spice Traders",
+    "city": "kochi",
+    "state": "kerala",
+    "category": "equipment",
+    "address": "",
+    "services": "Spice Processing Equipment",
+    "phone": ""
+  },
+  {
+    "name": "Gujarat Cotton Corp",
+    "city": "ahmedabad",
+    "state": "gujarat",
+    "category": "harvester",
+    "address": "",
+    "services": "Cotton Harvesting Equipment",
+    "phone": ""
+  },
+  {
+    "name": "Odisha Rice Mills",
+    "city": "bhubaneswar",
+    "state": "odisha",
+    "category": "equipment",
+    "address": "",
+    "services": "Rice Processing Equipment",
+    "phone": ""
+  },
+  {
+    "name": "Rajasthan Desert Farms",
+    "city": "jaipur",
+    "state": "rajasthan",
+    "category": "pesticide",
+    "address": "",
+    "services": "Desert Agriculture Solutions",
+    "phone": ""
+  },
+  {
+    "name": "Bihar Agri Center",
+    "city": "patna",
+    "state": "bihar",
+    "category": "tractor",
+    "address": "",
+    "services": "Tractor Sales & Service",
+    "phone": ""
+  }
+]

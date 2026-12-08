@@ -1,0 +1,77 @@
+import { useEffect, useState, type FormEvent } from 'react'
+import { Link } from 'react-router-dom'
+import { ArrowLeft, MapPin, MessageCircle, Phone, Send, Trash2, Users } from 'lucide-react'
+import { Button } from '../components/ui/button'
+import { askAi } from '../lib/aiApi'
+import dealers from '../data/dealers.json'
+
+function Heading({ title, description }: { title:string; description:string }) {
+  return <><Link className="text-link bf-back" to="/dashboard"><ArrowLeft size={16}/> Back to dashboard</Link><header className="page-heading"><span className="eyebrow">BROFARMAI WORKSPACE</span><h1>{title}</h1><p>{description}</p></header></>
+}
+function useStored<T>(key:string, initial:T):[T,(value:T)=>void] {
+  const [value,setValue]=useState<T>(()=>{try{const saved=localStorage.getItem(key);return saved ? JSON.parse(saved) as T : initial}catch{return initial}})
+  const save=(next:T)=>{setValue(next);localStorage.setItem(key,JSON.stringify(next))}
+  return [value,save]
+}
+function formValues(event:FormEvent<HTMLFormElement>) { return Object.fromEntries(new FormData(event.currentTarget).entries()) as Record<string,string> }
+function Input({ name,label,type='text',required=true }: { name:string;label:string;type?:string;required?:boolean }) {
+  return <label className="bf-field"><span>{label}</span><input name={name} type={type} required={required}/></label>
+}
+type RecordItem={id:number;[key:string]:string|number}
+export function FarmerNetwork() {
+  const [tab,setTab]=useState<'sell'|'buy'>('sell')
+  const [products,saveProducts]=useStored<RecordItem[]>('brofarmai-products',[])
+  const [requests,saveRequests]=useStored<RecordItem[]>('brofarmai-buy-requests',[])
+  const list=tab==='sell'?products:requests
+  const submit=(event:FormEvent<HTMLFormElement>)=>{event.preventDefault();const item={id:Date.now(),...formValues(event)};if(tab==='sell')saveProducts([item,...products]);else saveRequests([item,...requests]);event.currentTarget.reset()}
+  const remove=(id:number)=>tab==='sell'?saveProducts(products.filter(item=>item.id!==id)):saveRequests(requests.filter(item=>item.id!==id))
+  return <><Heading title="Farmer network" description="List produce or post a buy request. Entries are saved on this device."/><div className="bf-tab-row" role="tablist" aria-label="Farmer network"><button role="tab" aria-selected={tab==='sell'} className={tab==='sell'?'active':''} onClick={()=>setTab('sell')}>Sell products</button><button role="tab" aria-selected={tab==='buy'} className={tab==='buy'?'active':''} onClick={()=>setTab('buy')}>Buy products</button></div><div className="bf-feature-layout"><section className="bf-feature-panel"><h2>{tab==='sell'?'Add a product':'Post a request'}</h2><form className="bf-feature-form" onSubmit={submit}>{tab==='sell'?<><Input name="sellerName" label="Seller name"/><Input name="contact" label="Contact number" type="tel"/><Input name="name" label="Product name"/><Input name="quantity" label="Quantity"/><Input name="price" label="Price"/></>:<><Input name="buyerName" label="Buyer name"/><Input name="contact" label="Contact number" type="tel"/><Input name="productName" label="Product name"/><Input name="quantity" label="Quantity"/></>}<Button type="submit">{tab==='sell'?'Add product':'Send request'}</Button></form></section><section className="bf-feature-panel"><h2>{tab==='sell'?'Available products':'Buy requests'} <small>({list.length})</small></h2>{list.length? <div className="bf-result-list">{list.map(item=><article key={item.id}><Users size={20}/><div><strong>{String(item.name||item.productName)}</strong><p>{String(item.quantity)}{item.price?' · '+item.price:''} · {String(item.sellerName||item.buyerName)} · {String(item.contact)}</p></div><button className="bf-icon-action" aria-label="Remove listing" onClick={()=>remove(item.id)}><Trash2 size={17}/></button></article>)}</div>:<p className="bf-muted">No entries yet. Create the first one.</p>}</section></div></>
+}
+type Job={id:number;workType:string;peopleCount:string;date:string;duration:string;village:string;location:string;address:string;wage:string;contact:string;additionalInfo:string}
+export function Labour() {
+  const [jobs,saveJobs]=useStored<Job[]>('jobs',[])
+  const submit=(event:FormEvent<HTMLFormElement>)=>{event.preventDefault();saveJobs([{id:Date.now(),...formValues(event)} as Job,...jobs]);event.currentTarget.reset()}
+  return <><Heading title="Labour scheduling" description="Post local work requirements and manage saved jobs."/><div className="bf-feature-layout"><section className="bf-feature-panel"><h2>Post a requirement</h2><form className="bf-feature-form" onSubmit={submit}><label className="bf-field"><span>Work type</span><select name="workType" required><option value="">Choose a type</option>{['Planting','Harvesting','Weeding','Irrigation','Other'].map(value=><option key={value}>{value}</option>)}</select></label><Input name="peopleCount" label="People needed" type="number"/><Input name="date" label="Start date" type="date"/><Input name="duration" label="Duration (days)" type="number"/><Input name="village" label="Village"/><Input name="location" label="Location"/><Input name="address" label="Address" required={false}/><Input name="wage" label="Wage per day (₹)" type="number"/><Input name="contact" label="Contact number" type="tel"/><label className="bf-field"><span>Additional information</span><textarea name="additionalInfo"/></label><Button type="submit">Post requirement</Button></form></section><section className="bf-feature-panel"><h2>Posted jobs</h2>{jobs.length?<div className="bf-result-list">{jobs.map(job=><article key={job.id}><Users size={20}/><div><strong>{job.workType} · {job.peopleCount} people</strong><p>{job.village}, {job.location} · {job.date} · ₹{job.wage}/day</p><p>{job.contact}{job.additionalInfo?' · '+job.additionalInfo:''}</p></div><button className="bf-icon-action" aria-label="Remove job" onClick={()=>saveJobs(jobs.filter(item=>item.id!==job.id))}><Trash2 size={17}/></button></article>)}</div>:<p className="bf-muted">No jobs posted yet.</p>}<Link className="text-link" to="/labour-alerts">View labour alerts →</Link></section></div></>
+}
+type Alert={id:number;title:string;category:string;content:string}
+export function LabourAlerts() {
+  const [alerts,saveAlerts]=useStored<Alert[]>('brofarmai-labour-alerts',[])
+  const [filter,setFilter]=useState('all')
+  const submit=(event:FormEvent<HTMLFormElement>)=>{event.preventDefault();const form=formValues(event);saveAlerts([{id:Date.now(),title:form.title,category:form.category,content:form.content},...alerts]);event.currentTarget.reset()}
+  return <><Heading title="Alerts" description="Create and filter alerts saved on this device."/><div className="bf-feature-layout"><section className="bf-feature-panel"><h2>Create alert</h2><form className="bf-feature-form" onSubmit={submit}><Input name="title" label="Title"/><label className="bf-field"><span>Category</span><select name="category" required>{['Weather','Market','Government','Labour'].map(item=><option key={item}>{item}</option>)}</select></label><label className="bf-field"><span>Details</span><textarea name="content" required/></label><Button type="submit">Create alert</Button></form></section><section className="bf-feature-panel"><h2>Saved alerts</h2><div className="bf-tab-row">{['all','Weather','Market','Government','Labour'].map(item=><button key={item} className={filter===item?'active':''} onClick={()=>setFilter(item)}>{item}</button>)}</div><div className="bf-result-list">{alerts.filter(item=>filter==='all'||item.category===filter).map(alert=><article key={alert.id}><MessageCircle size={19}/><div><strong>{alert.title}</strong><p>{alert.category} · {alert.content}</p></div><button className="bf-icon-action" aria-label="Remove alert" onClick={()=>saveAlerts(alerts.filter(item=>item.id!==alert.id))}><Trash2 size={17}/></button></article>)}</div>{!alerts.length&&<p className="bf-muted">No saved alerts.</p>}</section></div></>
+}
+export function Shopkeepers() {
+  const [query,setQuery]=useState('')
+  const [state,setState]=useState('all')
+  const [category,setCategory]=useState('all')
+  const states=[...new Set(dealers.map(item=>item.state).filter(Boolean))].sort()
+  const categories=[...new Set(dealers.map(item=>item.category).filter(Boolean))].sort()
+  const shown=dealers.filter(item=>(state==='all'||item.state===state)&&(category==='all'||item.category===category)&&[item.name,item.city,item.address,item.services].join(' ').toLowerCase().includes(query.toLowerCase()))
+  return <><Heading title="Agricultural dealers" description="Search the dealer records supplied with the original directory. Verify details before visiting."/><div className="bf-directory-controls"><label className="bf-field"><span>Search</span><input value={query} onChange={event=>setQuery(event.target.value)} placeholder="Dealer, place, or service"/></label><label className="bf-field"><span>State</span><select value={state} onChange={event=>setState(event.target.value)}><option value="all">All states</option>{states.map(item=><option key={item} value={item}>{item.replaceAll('-',' ')}</option>)}</select></label><label className="bf-field"><span>Category</span><select value={category} onChange={event=>setCategory(event.target.value)}><option value="all">All categories</option>{categories.map(item=><option key={item}>{item}</option>)}</select></label></div><p className="bf-muted">{shown.length} dealers found</p><div className="bf-guide-grid">{shown.map(item=><article className="bf-feature-panel" key={item.name}><span className="eyebrow">{item.category}</span><h2>{item.name}</h2><p><MapPin size={16}/> {item.address || item.city+', '+item.state}</p><p>{item.services}</p><div className="bf-dealer-actions">{item.phone&&<a className="text-link" href={'tel:'+item.phone}><Phone size={16}/> Call</a>}<a className="text-link" target="_blank" rel="noopener noreferrer" href={'https://maps.google.com/?q='+encodeURIComponent(item.address||item.name+' '+item.city)}><MapPin size={16}/> Map</a></div></article>)}</div>{!shown.length&&<div className="bf-feature-panel">No dealers match these filters.</div>}</>
+}
+type Post={id:number;author:string;message:string;created_at:number}
+export function Forum() {
+  const [posts,setPosts]=useState<Post[]>([])
+  const [error,setError]=useState('')
+  const [busy,setBusy]=useState(false)
+  const load=async()=>{try{const response=await fetch('/api/forum');const body=await response.json() as {posts:Post[];error?:string};if(!response.ok)throw new Error(body.error||'Unable to load posts.');setPosts(body.posts);setError('')}catch(cause){setError(cause instanceof Error?cause.message:'Unable to load posts.')}}
+  useEffect(()=>{void load()},[])
+  const submit=async(event:FormEvent<HTMLFormElement>)=>{event.preventDefault();setBusy(true);try{const response=await fetch('/api/forum',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(formValues(event))});const body=await response.json() as {posts?:Post[];error?:string};if(!response.ok)throw new Error(body.error||'Unable to post.');setPosts(body.posts||[]);event.currentTarget.reset();setError('')}catch(cause){setError(cause instanceof Error?cause.message:'Unable to post.')}finally{setBusy(false)}}
+  return <><Heading title="Farmer forum" description="Share practical questions and experiences with the community."/><div className="bf-feature-layout"><section className="bf-feature-panel"><h2>Write a post</h2><form className="bf-feature-form" onSubmit={submit}><Input name="name" label="Your name"/><label className="bf-field"><span>Message</span><textarea name="message" required minLength={2} maxLength={2000}/></label><Button type="submit" disabled={busy}>{busy?'Posting…':'Post message'}</Button></form>{error&&<p className="error-panel" role="alert">{error}</p>}</section><section className="bf-feature-panel"><h2>Recent posts</h2>{posts.length?<div className="bf-result-list">{posts.map(post=><article key={post.id}><MessageCircle size={20}/><div><strong>{post.author}</strong><p>{post.message}</p><small>{new Date(post.created_at*1000).toLocaleString()}</small></div></article>)}</div>:<p className="bf-muted">No posts yet.</p>}</section></div></>
+}
+type Message={id:number;role:'user'|'assistant';text:string}
+export function Assistant() {
+  const [messages,setMessages]=useState<Message[]>([])
+  const [input,setInput]=useState('')
+  const [busy,setBusy]=useState(false)
+  const [error,setError]=useState('')
+  const submit=async(event:FormEvent<HTMLFormElement>)=>{event.preventDefault();const prompt=input.trim();if(!prompt)return;setMessages(current=>[...current,{id:Date.now(),role:'user',text:prompt}]);setInput('');setBusy(true);setError('');try{const answer=await askAi('/api/assistant',prompt,'Assistant');setMessages(current=>[...current,{id:Date.now()+1,role:'assistant',text:answer}])}catch(cause){setError(cause instanceof Error?cause.message:'Assistant unavailable.')}finally{setBusy(false)}}
+  return <><Heading title="AI farming assistant" description="Ask a farming question. Answers come from the existing server-side AI service."/><section className="bf-feature-panel bf-chat"><div className="bf-chat-messages">{messages.length?messages.map(message=><div className={'bf-chat-bubble '+message.role} key={message.id}><strong>{message.role==='user'?'You':'BroFarmAi'}</strong><p>{message.text}</p></div>):<div className="bf-chat-empty"><MessageCircle size={34}/><h2>What would you like to know?</h2><p>Ask about crops, soil, irrigation, or field planning.</p></div>}</div>{error&&<p className="error-panel" role="alert">{error}</p>}<form className="bf-chat-form" onSubmit={submit}><label className="sr-only" htmlFor="assistant-input">Ask a farming question</label><input id="assistant-input" value={input} onChange={event=>setInput(event.target.value)} maxLength={4000} placeholder="Ask a farming question…" required/><Button type="submit" disabled={busy||!input.trim()}><Send size={16}/>{busy?'Thinking…':'Send'}</Button></form></section></>
+}
+type FeedbackItem={id:number;name:string;email:string;feedback:string}
+export function Feedback() {
+  const [items,saveItems]=useStored<FeedbackItem[]>('brofarmai-feedback',[])
+  const [done,setDone]=useState(false)
+  const submit=(event:FormEvent<HTMLFormElement>)=>{event.preventDefault();saveItems([{id:Date.now(),...formValues(event)} as FeedbackItem,...items]);setDone(true);event.currentTarget.reset()}
+  return <><Heading title="Share feedback" description="Tell us what helps and what could improve. Feedback is saved on this device."/><div className="bf-feature-layout"><section className="bf-feature-panel"><h2>Your feedback</h2>{done&&<p className="success-message">Thank you. Your feedback was saved on this device.</p>}<form className="bf-feature-form" onSubmit={submit}><Input name="name" label="Full name"/><Input name="email" label="Email" type="email" required={false}/><label className="bf-field"><span>Your feedback</span><textarea name="feedback" required minLength={5}/></label><Button type="submit">Share feedback</Button></form></section><section className="bf-feature-panel"><h2>Feedback on this device</h2>{items.length?<div className="bf-result-list">{items.map(item=><article key={item.id}><MessageCircle size={19}/><div><strong>{item.name}</strong><p>{item.feedback}</p></div></article>)}</div>:<p className="bf-muted">No feedback saved yet.</p>}</section></div></>
+}

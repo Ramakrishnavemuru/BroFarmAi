@@ -1,0 +1,9 @@
+scikit-learn==1.6.1
+joblib==1.4.0
+pandas==2.0.2
+numpy==1.26.4
+tensorflow==2.20.0
+keras==3.11.3
+Pillow>=9.5,<12
+groq==1.7.0
+catboost==1.2.8
